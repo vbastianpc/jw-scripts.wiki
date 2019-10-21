@@ -7,7 +7,7 @@
 
 ## ¿Cómo funciona?
 
-El sitio [jw.org](jw.org) tiene un montón de publicaciones y archivos multimedia en cientos de idiomas. Para obtener los enlaces de descarga, se utiliza un buscador que entrega los enlaces y otra información adicional en formato `JSON`.
+El sitio [jw.org](jw.org) tiene un montón de publicaciones y archivos multimedia en cientos de idiomas. Para obtener los enlaces de descarga, se utiliza un buscador oficial que entrega los enlaces y otra información adicional en formato `JSON`.
 
 Por ejemplo, si queremos obtener los enlaces para el libro número 40 (Mateo) de la Biblia (nwt) en lengua de señas chilena (SCH), la url debería ser:
 
