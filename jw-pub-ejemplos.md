@@ -1,4 +1,6 @@
-Descarga publicaciones en formato pdf, mp3, epub, jwpub, rtf, zip, m4v o mp4 del sitio [JW.ORG](jw.org)
+Descarga inteligente de publicaciones en formato pdf, mp3, epub, rtf, zip, m4v o mp4 del sitio [JW.ORG](jw.org).
+
+Si ya las tenías descargadas, no se descargan nuevamente. Si tienes una versión antigua de la publicación, es reemplazada por la nueva.
 
 
 ## Modo de empleo
@@ -27,29 +29,46 @@ Opcional.
 
 * `--type` Tipo formato. Opciones válidas:
 
-    `video` mp4, m4v
+    `video` mp4, m4v. Valor por defecto.
 
     `audio` mp3
 
     `pdf` pdf
 
-    `epub` epub
+    `epub+zip` epub
 
-`python jw-pub nwt --lang SCH --type video "C:\Mis Descargas\"`
+    `rtf` rtf
 
-`python jw-pub bh --lang S --type pdf "C:\Mis Descargas\"`
+    `zip` zip. Esta opción es una caja de sorpresas. Puedes encontrar archivos de audio, video, en braile, etc
 
-`python jw-pub w201910 --lang E --type pdf "C:\Mis Descargas\"`
+* `--lang` Código del idioma. Por defecto `S`. Español es `S`, inglés es `E`, lenguaje de señas chilena es `SCH`. Si ingresas un código de idioma incorrecto, el programa te mostrará los idiomas válidos.
+
+* `--no-download` No descarga nada. Sólo analiza las publicaciones elegidas
+
+* `--quality` Por defecto `720`. Opciones válidas `480` `360` `240`. Tiene sentido si la usas en combinación con `--type video`
+
+* `--book` Número de libro. Por defecto `0`. Si la usas en combinación con la Biblia (`nwt` o `bi12`), seleccionas un libro específico.
+
+### Carpeta de destino
+
+Obligatorio. Al final de todo debes indicar la carpeta donde se descargarán las publicaciones. Se recomienda escribir la ruta entre comillas `""`. Si estás en Windows, encontrarás la ruta en la barra de direcciones de la carpeta abierta. Si estás en macOS, selecciona la carpeta y presiona `Cmd ⌘` + `Alt ⌥` + `C` para copiar la ruta.
 
 
+## Ejemplos
 
---lang [código del idioma]
+* Descargar todos los videos de la Biblia en lenguaje de señas chilena en calidad 720p.
 
---type [tipo de contenido]
+    `python jw-pub nwt --lang SCH "C:\Mis Descargas\"`
 
---download
+* Descargar los videos del libro de _Marcos_ en lenguaje de señas chilena en calidad 720p.
 
---quality [calidad del video]
+    `python jw-pub nwt --lang SCH --book 41 "C:\Mis Descargas\"`
 
---book [libro de la Biblia]
+* Descargar el folleto _Buenas noticias_ en español en formato pdf.
+
+    `python jw-pub fg --type pdf "C:\Mis Descargas\"`
+
+* Descargar los audios de la Atalaya (ed. estudio) de Octubre de 2019 en inglés.
+
+    `python jw-pub w201910 --lang E --type audio "C:\Mis Descargas\"`
 
