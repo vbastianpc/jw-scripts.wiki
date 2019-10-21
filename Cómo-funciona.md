@@ -2,7 +2,7 @@
 
 1. Descarga publicaciones y archivos multimedia del sitio [jw.org](jw.org) recursivamente.
 
-2. Corta videos de lengua de señas según sus marcadores. (Utilizando el software [ffmpeg](https://www.ffmpeg.org))
+2. Corta videos de lengua de señas según sus marcadores (utilizando el software [ffmpeg](https://www.ffmpeg.org))
 
 
 ## ¿Cómo funciona?
