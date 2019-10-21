@@ -51,7 +51,7 @@ Opcional.
 
 ### Carpeta de destino
 
-Obligatorio. Al final de todo debes indicar la carpeta donde se descargarán las publicaciones. Se recomienda escribir la ruta entre comillas `""`. Si estás en Windows, encontrarás la ruta en la barra de direcciones de la carpeta abierta. Si estás en macOS, selecciona la carpeta y presiona `Cmd ⌘` + `Alt ⌥` + `C` para copiar la ruta.
+Obligatorio. Al final de todo debes indicar la carpeta donde se descargarán las publicaciones. Se recomienda escribir la ruta entre comillas `""`. Si estás en Windows, encontrarás la ruta en la barra de direcciones de la carpeta abierta. Si estás en macOS, selecciona la carpeta y presiona `Cmd ⌘` + `Alt ⌥` + `C` para copiar la ruta. Si quieres elegir la misma carpeta donde se encuentra `jw-scripts-master`, tan solo escribe `.`
 
 
 ## Ejemplos
