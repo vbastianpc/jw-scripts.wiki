@@ -37,9 +37,9 @@ Opcional.
 
     `epub+zip` epub
 
-    `rtf` rtf
+    `rtf` Archivo de texto enriquecido
 
-    `zip` zip. Esta opción es una caja de sorpresas. Puedes encontrar archivos de audio, video, en braile, etc
+    `zip` Esta opción es una caja de sorpresas. Puedes encontrar archivos de audio, video, epub, en braile, etc
 
 * `--lang` Código del idioma. Por defecto `S`. Español es `S`, inglés es `E`, lenguaje de señas chilena es `SCH`. Si ingresas un código de idioma incorrecto, el programa te mostrará los idiomas válidos.
 
