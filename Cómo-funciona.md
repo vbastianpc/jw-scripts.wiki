@@ -14,7 +14,7 @@ Por ejemplo, si queremos obtener los enlaces para el libro número 40 (Mateo) de
 `https://apps.jw.org/GETPUBMEDIALINKS?output=json&alllangs=0&langwritten=SCH&txtCMSLang=SCH&pub=nwt&booknum=40`
 
 
-Por otro lado, si quisiéramos obtener los enlaces de los Programas Mensuales de JW Broadcasting en español, la url debe ser:
+Por otro lado, si quisiéramos obtener los enlaces de la categoría Programas Mensuales de JW Broadcasting en español, la url debe ser:
 
 `https://data.jw-api.org/mediator/v1/categories/S/StudioMonthlyPrograms`
 
