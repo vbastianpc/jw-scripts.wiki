@@ -12,15 +12,15 @@ En algunas versiones de macOS debes reemplazar `python` por `python3`
 ### `pub`
 Obligatorio. Código de la publicación, por ejemplo:
 
-`ia` Ejemplos de fe
+* `ia` Ejemplos de fe
 
-`fg` Buenas noticias
+* `fg` Buenas noticias
 
-`wp201901` La Atalaya (ed. para el público) Núm. 1, 2019 (Enero)
+* `wp201901` La Atalaya (ed. para el público) Núm. 1, 2019 (Enero)
 
-`w201909` La Atalaya (ed. estudio) Septiembre de 2019
+* `w201909` La Atalaya (ed. estudio) Septiembre de 2019
 
-`g201903` ¡Despertad! Núm. 1, 2019 (Marzo)
+* `g201903` ¡Despertad! Núm. 1, 2019 (Marzo)
 
 Puedes encontrar más códigos de publicaciones en [WOL](wol.jw.org)
 
@@ -30,24 +30,33 @@ Puedes encontrar más códigos de publicaciones en [WOL](wol.jw.org)
 Opcional.
 
 * `--type` Tipo formato. Opciones válidas:
+    * `video` mp4, m4v. Valor por defecto.
+    * `audio` mp3
+    * `pdf` pdf
+    * `epub+zip` epub
+    * `rtf` Archivo de texto enriquecido
+    * `zip` Esta opción es una caja de sorpresas. Puedes encontrar archivos de audio, video, epub, en braile, etc
 
-    `video` mp4, m4v. Valor por defecto.
-
-    `audio` mp3
-
-    `pdf` pdf
-
-    `epub+zip` epub
-
-    `rtf` Archivo de texto enriquecido
-
-    `zip` Esta opción es una caja de sorpresas. Puedes encontrar archivos de audio, video, epub, en braile, etc
-
-* `--lang` Código del idioma. Por defecto `S`. Español es `S`, inglés es `E`, lenguaje de señas chilena es `SCH`. Si ingresas un código de idioma incorrecto, el programa te mostrará los idiomas válidos.
+* `--lang` Código del idioma. Si ingresas un código de idioma incorrecto, el programa te mostrará los idiomas válidos. Algunos ejemplos son:
+    * `S` Español. Valor por defecto.
+    * `E` Inglés
+    * `F` Francés
+    * `B` Checo
+    * `I` Italiano
+    * `T` Portugués (Brasil)
+    * `SCH` Lengua de señas chilena
+    * `ASL` Lenguaje de señas americana
+    * `LSB` Lenguaje de señas brasileña
+    * `ISL` Lenguaje de señas italiana
 
 * `--no-download` No descarga nada. Sólo analiza las publicaciones elegidas
 
-* `--quality` Por defecto `720`. Opciones válidas `480` `360` `240`. Tiene sentido si la usas en combinación con `--type video`
+* `--quality` Tiene sentido si la usas en combinación con `--type video`
+    * `720` Valor por defecto
+    * `480` 
+    * `360` 
+    * `240` 
+
 
 * `--book` Número de libro. Por defecto `0`. Si la usas en combinación con la Biblia (`nwt` o `bi12`), seleccionas un libro específico.
 
