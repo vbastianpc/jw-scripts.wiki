@@ -7,6 +7,8 @@ Si ya las tenías descargadas, no se descargan nuevamente. Si tienes una versió
 
 `python jw-pub [pub] [opciones] [carpeta de destino]`
 
+En algunas versiones de macOS debes reemplazar `python` por `python3`
+
 ### `pub`
 Obligatorio. Código de la publicación, por ejemplo:
 
