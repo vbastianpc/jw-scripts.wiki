@@ -40,11 +40,11 @@ In some versions of macOS you must replace `python` with` python3`
 
 * `--subtitles-only` Searches only for the subtitle file, if available.
 
-* `--burned-subtitles` Preference to videos with subtitles _burned_. (In the past videos like this were made. Now subtitles come _adjuntos_ in the video, allowing them to be activated or deactivated)
+* `--burned-subtitles` Preference to videos with subtitles _burned_. (In the past videos like this were made. Now subtitles come _attached_ in the video, allowing them to be activated or deactivated)
 
 * `--latest` Searches for the most recent video of the selected category.
 
-* `--no-download` Do not download anything. Simply display the videos found on the screen. Useful for testing tests.
+* `--no-download` Do not download anything. Simply display the videos found on the screen. Useful for testing.
 
 * `--limit-rate` Download speed limit. By default it has a low value so as not to overload the `1M` servers (1 megabyte). `0` not to set a limit. Write a number followed by the corresponding suffix.
     * `K` kilobyte
