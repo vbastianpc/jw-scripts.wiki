@@ -5,7 +5,7 @@
 2. Cut sign language videos according to your bookmarks (using the software [ffmpeg](https://www.ffmpeg.org))
 
 
-## How does it work?
+## How it works?
 
 The site [JW.ORG](jw.org) has a lot of publications and multimedia files in hundreds of languages. To obtain the download links, an official search engine is used that delivers the links and other additional information in `JSON` format.
 
