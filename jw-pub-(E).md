@@ -5,7 +5,7 @@ If you already had downloaded publications, they are not downloaded again. If yo
 
 ## How to use
 
-`python jw-pub [pub] [options] [destination folder]`
+`python jw-pub <pub> [options] <destination folder>`
 
 In some versions of macOS you must replace `python` with` python3`
 
