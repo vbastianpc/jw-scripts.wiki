@@ -1,6 +1,6 @@
 # On Windows
 
-1. Install the latest version of [Python for Windows](https://www.python.org/downloads/windows/)
+1. Install the latest version of [Python for Windows](https://www.python.org/downloads/)
 
     * Be sure to check the "Add Python to PATH" option during installation
 
@@ -25,7 +25,7 @@
 
 # Installation in macOS
 
-1. If you have macOS Catalina, you can skip this step. If not, install the latest version of [Python for macOS](https://www.python.org/downloads/mac-osx/)
+1. If you have macOS Catalina, you can skip this step. If not, install the latest version of [Python for macOS](https://www.python.org/downloads/)
 
 2. Download [jw-scripts](https://github.com/vbastianpc/jw-scripts) as a ZIP file
 
