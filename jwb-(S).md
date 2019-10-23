@@ -1,7 +1,7 @@
 Descarga inteligente de la sección [VIDEOS](https://www.jw.org/es/biblioteca/videos/) del sitio [JW.ORG](jw.org) (Antiguamente esta sección se encontraba en el sitio [tv.jw.org](tv.jw.org))
 
 ## Modo de empleo
-`python jwb [opciones] [carpeta de destino]`
+`python jwb [opciones] <carpeta de destino>`
 
 En algunas versiones de macOS debes reemplazar `python` por `python3`
 
