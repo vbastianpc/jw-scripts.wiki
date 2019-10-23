@@ -4,7 +4,7 @@ Sólo cortará los versículos que te falten. O de los cuales exista una versió
 
 ## Modo de empleo
 
-`python jw-signs [input] [opciones] [carpeta de destino]`
+`python jw-signs <input> [opciones] <carpeta de destino>`
 
 En algunas versiones de macOS debes reemplazar `python` por `python3`
 
