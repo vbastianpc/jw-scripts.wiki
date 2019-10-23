@@ -4,7 +4,7 @@ It will only split the missing verses. Or of which there is an updated version.
 
 ## How to use
 
-`python jw-signs [input] [options] [output folder]`
+`python jw-signs <input> [options] <output folder>`
 
 In some versions of macOS you must replace `python` with` python3`
 
