@@ -1,7 +1,7 @@
-Smart download of the [VIDEOS](https://www.jw.org/en/biblioteca/videos/) section of the site [JW.ORG](jw.org) (Formerly this section was on the site [tv.jw.org](tv.jw.org))
+Smart download of the [VIDEOS](https://www.jw.org/en/library/videos/) section of the site [JW.ORG](jw.org) (Formerly this section was on the site [https://tv.jw.org](tv.jw.org))
 
 ## How to use
-`python jwb [options] [output folder]`
+`python jwb [options] <output folder>`
 
 In some versions of macOS you must replace `python` with` python3`
 
@@ -14,7 +14,7 @@ In some versions of macOS you must replace `python` with` python3`
     * `StudioTalks` Talks
     * `VideoOnDemand` All categories. Default value
 
-    You can go to the [VIDEOS] section (https://www.jw.org/es/biblioteca/videos/) and click on a category. In the address bar of your browser you will see the name of the main category. If you now click on a video, in the address bar you will see the name of the subcategory.
+    You can go to the [VIDEOS](https://www.jw.org/en/library/videos/) section and click on a category. In the address bar of your browser you will see the name of the main category. If you now click on a video, in the address bar you will see the name of the subcategory.
 
 * `--exclude` Excludes category. Separate them with a comma `,` if you exclude more than one.
 
