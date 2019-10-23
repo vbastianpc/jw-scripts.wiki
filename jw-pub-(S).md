@@ -5,7 +5,7 @@ Si ya las tenías descargadas, no se descargan nuevamente. Si tienes una versió
 
 ## Modo de empleo
 
-`python jw-pub [pub] [opciones] [carpeta de destino]`
+`python jw-pub <pub> [opciones] <carpeta de destino>`
 
 En algunas versiones de macOS debes reemplazar `python` por `python3`
 
@@ -26,8 +26,6 @@ Puedes encontrar más códigos de publicaciones en [WOL](wol.jw.org)
 
 
 ### Opciones
-
-Opcional.
 
 * `--type` Tipo formato. Opciones válidas:
     * `video` mp4, m4v. Valor por defecto.
