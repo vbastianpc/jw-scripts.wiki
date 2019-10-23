@@ -14,6 +14,23 @@
 
 4. Si deseas cortar videos con `jw-signs`, descarga [ffmpeg](https://ffmpeg.zeranoe.com/builds/) para Windows  (versión _static_). Busca los archivos `ffmpeg` y `ffprobe` y cópialos en la carpeta `C:\JW\jw-scripts-master`
 
+## Verificando la instalación
+
+1. Abre la ventana de comandos, escribe `cd "C:\JW\jw-scripts-master"` y pulsa enter. (Recuerda que debes reemplazar `C:\JW` por la ruta de la carpeta que hayas creado)
+
+2. Verifica la instalación de `python`, `curl`, `ffmpeg` y `ffprobe` como se muestra en la imagen.
+
+    `python --version`
+
+    `curl --version`
+
+    `ffmpeg -v 0`
+
+    `ffprobe -v 0`
+
+
+![check](https://github.com/vbastianpc/jw-scripts/blob/master/docs/Windows/check_installation.png)
+
 
 ## Utilizando el programa
 
