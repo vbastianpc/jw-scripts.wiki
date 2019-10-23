@@ -19,7 +19,7 @@
 
 1. Abre la ventana de comandos, escribe `cd "C:\JW\jw-scripts-master"` y pulsa enter. (Recuerda que debes reemplazar `C:\JW` por la ruta de la carpeta que hayas creado)
 
-2. Ahora puedes llamar a los programas [jw-pub](https://github.com/vbastianpc/jw-scripts/wiki/jw-pub-ejemplos), [jw-signs](https://github.com/vbastianpc/jw-scripts/wiki/jw-signs-ejemplos) y [jwb-index](https://github.com/vbastianpc/jw-scripts/wiki/jwb-index-ejemplos). Pincha en los enlaces para encontrar más detalles.
+2. Ahora puedes llamar a los programas [jw-pub](https://github.com/vbastianpc/jw-scripts/wiki/jw-pub-(S)), [jw-signs](https://github.com/vbastianpc/jw-scripts/wiki/jw-signs-(S)) y [jwb](https://github.com/vbastianpc/jw-scripts/wiki/jwb-(S)). Pincha en los enlaces para encontrar más detalles.
 
 ***
 
@@ -40,5 +40,5 @@
  
     `cd ~/Desktop/JW/jw-scripts-master`
 
-2. Ahora puedes llamar a los programas [jw-pub](https://github.com/vbastianpc/jw-scripts/wiki/jw-pub-ejemplos), [jw-signs](https://github.com/vbastianpc/jw-scripts/wiki/jw-signs-ejemplos) y [jwb-index](https://github.com/vbastianpc/jw-scripts/wiki/jwb-index-ejemplos). Pincha en los enlaces para encontrar más detalles.
+2. Ahora puedes llamar a los programas [jw-pub](https://github.com/vbastianpc/jw-scripts/wiki/jw-pub-(S)), [jw-signs](https://github.com/vbastianpc/jw-scripts/wiki/jw-signs-(S)) y [jwb](https://github.com/vbastianpc/jw-scripts/wiki/jwb-(S)). Pincha en los enlaces para encontrar más detalles.
 
