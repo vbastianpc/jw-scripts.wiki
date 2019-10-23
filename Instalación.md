@@ -51,9 +51,27 @@
 3. Si deseas cortar videos con `jw-signs`, descarga [ffmpeg](https://ffmpeg.zeranoe.com/builds/) para macOS  (versión _static_). Busca y copia los archivos `ffmpeg` y `ffprobe` en la carpeta `~/Desktop/JW/jw-scripts-master`
 
 
+## Verificando la instalación
+
+1. Abre la Terminal, escribe `cd "~/Desktop/JW/jw-scripts-master"` y pulsa enter. (Recuerda que debes reemplazar `~/Desktop/JW` por la ruta de la carpeta que hayas creado)
+
+2. Verifica la instalación de `python`, `curl`, `ffmpeg` y `ffprobe` como se muestra en la imagen.
+
+    `python --version`
+
+    `curl --version`
+
+    `ffmpeg -v 0`
+
+    `ffprobe -v 0`
+
+
+![check](https://github.com/vbastianpc/jw-scripts/blob/master/docs/macOS/check_install.png)
+
+
 ## Utilizando el programa
 
-1. Abre el Terminal, escribe `cd `, arrastra la carpeta `jw-scripts-master` y pulsa enter. Debe quedar algo así
+1. Abre la Terminal, escribe `cd `, arrastra la carpeta `jw-scripts-master` y pulsa enter. Debe quedar algo así
  
     `cd ~/Desktop/JW/jw-scripts-master`
 
