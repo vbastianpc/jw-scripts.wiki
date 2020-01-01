@@ -18,7 +18,7 @@ Obligatorio. Directorio de un archivo de video específico, o de la carpeta dond
 
 * `--book` Selecciona un solo libro de la Biblia
 
-* `--hwaccel` Avanzado. Cortar videos con aceleración por hardware (sólo tarjetas NVIDIA). Debes instalar el último [controlador de tu tarjeta](https://www.nvidia.com/Download/index.aspx?lang=es) y el software [NVIDIA CUDA Toolkit](https://developer.nvidia.com/cuda-toolkit). Mira [esta página](https://developer.nvidia.com/video-encode-decode-gpu-support-matrix) para saber si tu tarjeta NVIDIA es compatible. Debes verificar en ambas tablas (NVENC y NVDEC) que tu tarjeta sea compatible con **H.264**. `--hwaccel` se ha verificado exitosamente con la tarjeta GeForce GTX 1050. 
+* `--hwaccel` Avanzado. Cortar videos con aceleración por hardware (sólo tarjetas NVIDIA). Debes instalar el último [controlador de tu tarjeta](https://www.nvidia.com/Download/index.aspx?lang=es) y el software [NVIDIA CUDA Toolkit](https://developer.nvidia.com/cuda-toolkit). Mira [esta página](https://developer.nvidia.com/video-encode-decode-gpu-support-matrix) para saber si tu tarjeta NVIDIA es compatible. Debes verificar en ambas tablas (NVENC y NVDEC) que tu tarjeta sea compatible con **H.264**. `--hwaccel` se ha verificado exitosamente con la tarjeta GeForce GTX 1060. 
 
 
 ### Carpeta de destino
