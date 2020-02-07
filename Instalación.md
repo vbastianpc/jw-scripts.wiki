@@ -4,7 +4,7 @@
 
     * Asegúrate de marcar la opción "Add Python to PATH" durante la instalación
 
-2. Descarga [jw-scripts](https://github.com/vbastianpc/jw-scripts/tree/beta) como archivo ZIP
+2. Descarga [jw-scripts](https://github.com/vbastianpc/jw-scripts) como archivo ZIP
 
     * Crea una carpeta y descomprímelo ahí. Por ejemplo `C:\JW`. (Puede ser cualquier otra carpeta, pero de ahora en adelante utilizaremos esta)
 
@@ -44,7 +44,7 @@
 
 1. Si tienes macOS Catalina, puedes saltarte este paso. Si no, instala la última versión de [Python para macOS](https://www.python.org/downloads/)
 
-2. Descarga [jw-scripts](https://github.com/vbastianpc/jw-scripts/tree/beta) como archivo ZIP
+2. Descarga [jw-scripts](https://github.com/vbastianpc/jw-scripts) como archivo ZIP
 
     * Crea una carpeta y descomprímelo ahí. Por ejemplo `~/Desktop/JW`
 
