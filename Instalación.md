@@ -53,7 +53,9 @@
 
 ## Verificando la instalación
 
-1. Abre la Terminal, escribe `cd "~/Desktop/JW/jw-scripts-master"` y pulsa enter. (Recuerda que debes reemplazar `~/Desktop/JW` por la ruta de la carpeta que hayas creado)
+1. Abre la Terminal, escribe `cd `, arrastra la carpeta `jw-scripts-master` y pulsa enter. Debe quedar algo así
+ 
+    `cd ~/Desktop/JW/jw-scripts-master`
 
 2. Verifica la instalación de `python`, `curl`, `ffmpeg` y `ffprobe` como se muestra en la imagen.
 
