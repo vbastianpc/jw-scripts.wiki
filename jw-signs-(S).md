@@ -6,11 +6,6 @@ Sólo cortará los versículos que te falten. O de los cuales exista una versió
 
 `python jw-signs <input> [opciones] <carpeta de destino>`
 
-Lo que está en corchetes angulares `< >` es obligatorio y debe ser reemplazado según corresponda.
-
-Lo que está en corchetes rectos `[ ]` es opcional.
-
-
 ### `input`
 
 Obligatorio. Ruta de un archivo de video, o el directorio donde están los videos. Arrastra el archivo de video o la carpeta aquí.
