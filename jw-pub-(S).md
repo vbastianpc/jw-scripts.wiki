@@ -7,11 +7,6 @@ No se descargarán nuevamente las publicaciones si ya las tenías descargadas. P
 
 `python jw-pub <publicación> [opciones] <carpeta de destino>`
 
-Lo que está en corchetes angulares `< >` es obligatorio y debe ser reemplazado según corresponda.
-
-Lo que está en corchetes rectos `[ ]` es opcional.
-
-
 ### `publicación`
 Obligatorio. Código de la publicación, por ejemplo:
 
