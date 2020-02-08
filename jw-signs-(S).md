@@ -1,4 +1,4 @@
-Corta los videos de la Biblia en lengua de señas en versículos. En cualquier idioma. Ordenados en subcarpetas. Inteligentemente. Automáticamente.
+Corta los videos de la Biblia en lengua de señas. Por versículos. Ordenados en subcarpetas. En cualquier idioma. Inteligentemente. Automáticamente.
 
 Sólo cortará los versículos que te falten. O de los cuales exista una versión actualizada.
 
