@@ -42,40 +42,25 @@
 
 # Instalación en macOS
 
-1. Si tienes macOS Catalina, puedes saltarte este paso. Si no, instala la última versión de [Python para macOS](https://www.python.org/downloads/)
+1. Descarga e instala [miniconda](https://repo.anaconda.com/miniconda/Miniconda3-latest-MacOSX-x86_64.pkg).
+    - Durante la instalación, pulsa el botón _Cambiar la ubicación de la instalación_ y selecciona _Instalar únicamente para mí_.
 
-2. Descarga [jw-scripts](https://github.com/vbastianpc/jw-scripts) como archivo ZIP
+2. Copia y pega los siguientes comandos en la Terminal de macOS:
 
-    * Crea una carpeta y descomprímelo ahí. Por ejemplo `~/Desktop/JW`
+    `source ~/opt/miniconda/bin/activate`
 
-3. Si deseas cortar videos con `jw-signs`, descarga [ffmpeg](https://ffmpeg.zeranoe.com/builds/) para macOS  (versión _static_). Busca y copia los archivos `ffmpeg` y `ffprobe` en la carpeta `~/Desktop/JW/jw-scripts-master`
+    `conda init zsh`
 
+    `git clone https://github.com/vbastianpc/jw-scripts`
 
-## Verificando la instalación
-
-1. Abre la Terminal, escribe `cd `, arrastra la carpeta `jw-scripts-master` y pulsa enter. Debe quedar algo así
- 
-    `cd ~/Desktop/JW/jw-scripts-master`
-
-2. Verifica la instalación de `python`, `curl`, `ffmpeg` y `ffprobe` como se muestra en la imagen.
-
-    `python --version`
-
-    `curl --version`
-
-    `ffmpeg -v 0`
-
-    `ffprobe -v 0`
-
-
-![check](https://github.com/vbastianpc/jw-scripts/blob/master/docs/macOS/check_install.png)
+    `conda env update -f jw-scripts/req.yml`
 
 
 ## Utilizando el programa
 
-1. Abre la Terminal, escribe `cd `, arrastra la carpeta `jw-scripts-master` y pulsa enter. Debe quedar algo así
+1. Escribe el siguiente comando en la Terminal.
  
-    `cd ~/Desktop/JW/jw-scripts-master`
+    `cd jw-scripts`
 
-2. Ahora puedes llamar a los programas [jw-pub](https://github.com/vbastianpc/jw-scripts/wiki/jw-pub-(S)), [jw-signs](https://github.com/vbastianpc/jw-scripts/wiki/jw-signs-(S)) y [jwb](https://github.com/vbastianpc/jw-scripts/wiki/jwb-(S)). Pincha en los enlaces para encontrar más detalles.
+2. Ahora puedes utilizar a los programas [jw-pub](https://github.com/vbastianpc/jw-scripts/wiki/jw-pub-(S)), [jw-signs](https://github.com/vbastianpc/jw-scripts/wiki/jw-signs-(S)) y [jwb](https://github.com/vbastianpc/jw-scripts/wiki/jwb-(S)). Pincha en los enlaces para encontrar más detalles.
 
