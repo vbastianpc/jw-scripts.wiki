@@ -1,16 +1,21 @@
 Descarga inteligente de publicaciones en formato pdf, mp3, epub, rtf, zip, m4v o mp4 del sitio [JW.ORG](jw.org).
 
-Si ya las tenías descargadas, no se descargan nuevamente. Si tienes una versión antigua de la publicación, es reemplazada por la nueva.
+No se descargarán nuevamente las publicaciones si ya las tenías descargadas. Pero si tienes una versión antigua de la publicación, será reemplazada por la nueva.
 
 
 ## Modo de empleo
 
-`python jw-pub <pub> [opciones] <carpeta de destino>`
+`python jw-pub <publicación> [opciones] <carpeta de destino>`
 
-En algunas versiones de macOS debes reemplazar `python` por `python3`
+Lo que está en corchetes angulares `< >` es obligatorio y debe ser reemplazado según corresponda.
 
-### `pub`
+Lo que está en corchetes rectos `[ ]` es opcional.
+
+
+### `publicación`
 Obligatorio. Código de la publicación, por ejemplo:
+
+* `nwt` La Biblia. Traducción del Nuevo Mundo (edición del 2013).
 
 * `ia` Ejemplos de fe
 
@@ -21,6 +26,9 @@ Obligatorio. Código de la publicación, por ejemplo:
 * `w201909` La Atalaya (ed. estudio) Septiembre de 2019
 
 * `g201903` ¡Despertad! Núm. 1, 2019 (Marzo)
+
+* `osg` Canciones de JW Broadcasting
+
 
 Puedes encontrar más códigos de publicaciones en [WOL](wol.jw.org)
 
