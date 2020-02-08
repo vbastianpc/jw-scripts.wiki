@@ -3,7 +3,6 @@ Descarga inteligente de la sección [VIDEOS](https://www.jw.org/es/biblioteca/vi
 ## Modo de empleo
 `python jwb [opciones] <carpeta de destino>`
 
-En algunas versiones de macOS debes reemplazar `python` por `python3`
 
 ### `opciones`
 * `--category` Nombre de la(s) categoría(s) o subcategoría(s). Sepáralas con una coma `,` en caso de elegir más de una. Algunos ejemplos:
@@ -14,7 +13,7 @@ En algunas versiones de macOS debes reemplazar `python` por `python3`
     * `StudioTalks` Discursos
     * `VideoOnDemand` Todas las categorías. Valor por defecto
 
-    Puedes ir a la sección [VIDEOS](https://www.jw.org/es/biblioteca/videos/) y hacer click en una categoría. En la barra de direcciones de tu navegador verás el nombre de la categoría principal. Si ahora haces click en una video, en la barra de direcciones verás el nombre de la subcategoría.
+    Puedes ir a la sección [VIDEOS](https://www.jw.org/es/biblioteca/videos/) y hacer click en una categoría. En la barra de direcciones de tu navegador verás el nombre de la categoría principal. Si ahora haces click en un video, en la barra de direcciones verás el nombre de la subcategoría.
 
 * `--exclude` Excluye categoría. Sepáralas con una coma `,` en caso de excluir más de una.
 
@@ -51,7 +50,7 @@ En algunas versiones de macOS debes reemplazar `python` por `python3`
     * `M` megabyte
 
 ### Carpeta de destino
-Obligatorio. Al final de todo debes indicar la carpeta donde se descargarán las publicaciones. Se recomienda escribir la ruta entre comillas `""`. Si estás en Windows, encontrarás la ruta en la barra de direcciones de la carpeta abierta. Si estás en macOS, selecciona la carpeta y presiona `Cmd ⌘` + `Alt ⌥` + `C` para copiar la ruta. Si quieres elegir la misma carpeta donde se encuentra `jw-scripts-master`, tan solo escribe `.`
+Obligatorio. Al final de todo debes indicar la ruta de la carpeta donde se descargarán las publicaciones. Arrastra aquí la carpeta.
 
 
 ## Ejemplos
