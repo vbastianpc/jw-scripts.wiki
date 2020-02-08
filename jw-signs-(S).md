@@ -6,12 +6,14 @@ Sólo cortará los versículos que te falten. O de los cuales exista una versió
 
 `python jw-signs <input> [opciones] <carpeta de destino>`
 
-En algunas versiones de macOS debes reemplazar `python` por `python3`
+Lo que está en corchetes angulares `< >` es obligatorio y debe ser reemplazado según corresponda.
+
+Lo que está en corchetes rectos `[ ]` es opcional.
 
 
 ### `input`
 
-Obligatorio. Directorio de un archivo de video específico, o de la carpeta donde están los videos. Escribe la ruta entre comillas `""`
+Obligatorio. Ruta de un archivo de video, o el directorio donde están los videos. Arrastra el archivo de video o la carpeta aquí.
 
 
 ### `opciones`
@@ -23,9 +25,7 @@ Obligatorio. Directorio de un archivo de video específico, o de la carpeta dond
 
 ### Carpeta de destino
 
-Obligatorio. Al final de todo debes indicar la carpeta donde se cortarán los videos. Escribe la ruta entre comillas `""`
-
-Si estás en Windows, encontrarás la ruta en la barra de direcciones de la carpeta abierta. Si estás en macOS, selecciona la carpeta y presiona `Cmd ⌘` + `Alt ⌥` + `C` para copiar la ruta.
+Obligatorio. Al final de todo debes indicar la carpeta donde se cortarán los videos. Arrastra la carpeta aquí.
 
 
 ## Ejemplos
@@ -38,6 +38,6 @@ Si estás en Windows, encontrarás la ruta en la barra de direcciones de la carp
 
     `python jw-signs "C:\Biblia descargas" --book 1 --hwaccel "C:\Biblia"`
 
-* Cortar el video `nwt_19_Ps_SCH_10_r720P.mp4` en la carpeta `Biblia`
+* Cortar el video `nwt_19_Ps_SCH_10_r720P.mp4` en la carpeta `Salmos`
 
-    `python jw-signs "C:\Biblia descargas\nwt_19_Ps_SCH_10_r720P.mp4" "C:\Biblia"`
+    `python jw-signs "C:\Biblia descargas\nwt_19_Ps_SCH_10_r720P.mp4" "C:\Salmos"`
