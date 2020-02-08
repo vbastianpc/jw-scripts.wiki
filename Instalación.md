@@ -22,7 +22,7 @@
 
 # Instalación en macOS
 
-1. Descarga e instala [Miniconda](https://repo.anaconda.com/miniconda/Miniconda3-latest-MacOSX-x86_64.pkg).
+1. Descarga e instala [Miniconda3](https://repo.anaconda.com/miniconda/Miniconda3-latest-MacOSX-x86_64.pkg).
     - Durante la instalación, pulsa el botón _Cambiar la ubicación de la instalación_ y selecciona _Instalar únicamente para mí_.
 
 2. Copia y pega los siguientes comandos en la Terminal de macOS:
