@@ -46,15 +46,15 @@
 
 <br/>
 
-Descargar el libro de Génesis en lenguaje de señas chilena en la carpeta _Descargas Biblia_
+Descargar el libro de Génesis en lenguaje de señas chilena en la carpeta _descargas\_nwt_
 
-`python jw-pub nwt --book 1 --lang SCH "~/Desktop/Descargas Biblia"`
+`python jw-pub nwt --book 1 --lang SCH ~/Desktop/descargas_nwt`
 
 <br/>
 
-Seleccionar los videos de Génesis que se encuentren en _Descargas Biblia_ y cortarlos en _Biblia por versículos_
+Seleccionar los videos de Génesis que se encuentren en _descargas\_nwt_ y cortarlos en _Biblia_
 
-`python jw-signs nwt "~/Desktop/Descargas Biblia" --book 1 "~/Desktop/Biblia por versículos"`
+`python jw-signs nwt ~/Desktop/descargas_nwt --book 1 ~/Desktop/Biblia`
 
 
 
