@@ -2,14 +2,14 @@
 
 1. Descarga publicaciones y archivos multimedia del sitio [JW.ORG](jw.org) recursivamente.
 
-2. Corta videos de lengua de señas según sus marcadores (utilizando el software [ffmpeg](https://www.ffmpeg.org))
+2. Corta la Biblia en lengua de señas por versículos.
 
 
 ## ¿Cómo funciona?
 
-El sitio [JW.ORG](jw.org) tiene un montón de publicaciones y archivos multimedia en cientos de idiomas. Para obtener los enlaces de descarga, se utiliza un buscador oficial que entrega los enlaces y otra información adicional en formato `JSON`.
+El sitio [JW.ORG](jw.org) tiene un montón de publicaciones y archivos multimedia en cientos de idiomas. Este programa, internamente, utiliza un buscador oficial que entrega los enlaces y otra información adicional en formato `JSON`.
 
-Por ejemplo, si queremos obtener los enlaces para el libro número 40 (Mateo) de la Biblia (nwt) en lengua de señas chilena (SCH), la url debería ser:
+Por ejemplo, si queremos obtener los enlaces para el libro de Mateo (número 40) de la Biblia (nwt) en lengua de señas chilena (SCH), la url debería ser:
 
 `https://apps.jw.org/GETPUBMEDIALINKS?output=json&alllangs=0&langwritten=SCH&txtCMSLang=SCH&pub=nwt&booknum=40`
 
