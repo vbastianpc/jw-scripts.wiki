@@ -42,5 +42,19 @@
  
     `cd jw-scripts`
 
-2. Ahora puedes utilizar los programas [jw-pub](https://github.com/vbastianpc/jw-scripts/wiki/jw-pub-(S)), [jw-signs](https://github.com/vbastianpc/jw-scripts/wiki/jw-signs-(S)) y [jwb](https://github.com/vbastianpc/jw-scripts/wiki/jwb-(S)). Pincha en los enlaces para encontrar más detalles.
+2. Ahora puedes utilizar los programas [jw-pub](https://github.com/vbastianpc/jw-scripts/wiki/jw-pub-(S)), [jw-signs](https://github.com/vbastianpc/jw-scripts/wiki/jw-signs-(S)) y [jwb](https://github.com/vbastianpc/jw-scripts/wiki/jwb-(S)). Pincha en los enlaces para encontrar más detalles. Aquí algunos ejemplos:
+
+<br/>
+
+Descargar el libro de Génesis en lenguaje de señas chilena en la carpeta _Descargas Biblia_
+
+`python jw-pub nwt --book 1 --lang SCH "~/Desktop/Descargas Biblia"`
+
+<br/>
+
+Seleccionar los videos de Génesis que se encuentren en _Descargas Biblia_ y cortarlos en _Biblia por versículos_
+
+`python jw-signs nwt "~/Desktop/Descargas Biblia" --book 1 "~/Desktop/Biblia por versículos"`
+
+
 
