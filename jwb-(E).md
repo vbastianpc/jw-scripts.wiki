@@ -1,9 +1,7 @@
-Smart download of the [VIDEOS](https://www.jw.org/en/library/videos/) section of the site [JW.ORG](jw.org) (Formerly this section was on the site [https://tv.jw.org](tv.jw.org))
+Smart download of the [VIDEOS](https://www.jw.org/en/library/videos/) section of the site [JW.ORG](jw.org) (Formerly this section was on the site [tv.jw.org](https://tv.jw.org))
 
 ## How to use
-`python jwb [options] <output folder>`
-
-In some versions of macOS you must replace `python` with` python3`
+`python jwb [options] <output dir>`
 
 ### `options`
 * `--category` Name of the category or subcategory. Separate them with a comma `,` if you choose more than one. Some examples:
@@ -50,23 +48,29 @@ In some versions of macOS you must replace `python` with` python3`
     * `K` kilobyte
     * `M` megabyte
 
-### Output folder
-Required. At the end of everything you must indicate the folder where the publications will be downloaded. It is recommended to enter the path in quotes `" "`. If you are on Windows, you will find the path in the address bar of the open folder. If you are in macOS, select the folder and press `Cmd ⌘` + ` Alt ⌥` + `C` to copy the path. If you want to choose the same folder where `jw-scripts-master` is located, just type `.`
+### `output dir`
+Required. Directory where the publications will be downloaded. Drag and drop the folder into the command prompt.
 
 
 ## Examples
 
 * Download all videos of Monthly Programs since January 2019 in Spanish.
 
-    `python jwb --since 2019-01-01 --category StudioMonthlyPrograms "C:\My Downloads\"`
+    `python jwb --since 2019-01-01 --category StudioMonthlyPrograms "C:\My Downloads"`
+
+<br/>
 
 * Download all videos in the Children category excluding those in the Whiteboard Animations subcategory in Czech.
 
-    `python jwb --lang B --category VODChildren --exclude ChildrenWhiteboard "C:\My Downloads\"`
+    `python jwb --lang B --category VODChildren --exclude ChildrenWhiteboard "C:\My Downloads"`
+
+<br/>
 
 * Download only subtitle files of the Talks category
     
-    `python jwb --category StudioTalks --subtitles-only "C:\My Downloads\"`
+    `python jwb --category StudioTalks --subtitles-only "C:\My Downloads"`
+
+<br/>
 
 * Show the list of videos of the 2018 Convention
 
