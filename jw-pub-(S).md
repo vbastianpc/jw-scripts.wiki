@@ -1,6 +1,6 @@
 Descarga inteligente de publicaciones en formato pdf, mp3, epub, rtf, zip, m4v o mp4 del sitio [JW.ORG](jw.org).
 
-No se descargarán nuevamente las publicaciones si ya las tenías descargadas. Pero si tienes una versión antigua de la publicación, será reemplazada por la nueva.
+¿Inteligente? Sí. Si tenías una publicación y la intentas descargar nuevamente, simplemente no se descargará. Y si tenías una versión antigua, será reemplazada por la nueva.
 
 
 ## Modo de empleo
@@ -25,7 +25,7 @@ Obligatorio. Código de la publicación, por ejemplo:
 * `osg` Canciones de JW Broadcasting
 
 
-Puedes encontrar más códigos de publicaciones en [WOL](wol.jw.org)
+Puedes encontrar más códigos de publicaciones en [wol](wol.jw.org), la biblioteca en línea.
 
 
 ### Opciones
@@ -63,7 +63,7 @@ Puedes encontrar más códigos de publicaciones en [WOL](wol.jw.org)
 
 ### Carpeta de destino
 
-Obligatorio. Al final de todo debes indicar la carpeta donde se descargarán las publicaciones. Se recomienda escribir la ruta entre comillas `""`. Si estás en Windows, encontrarás la ruta en la barra de direcciones de la carpeta abierta. Si estás en macOS, selecciona la carpeta y presiona `Cmd ⌘` + `Alt ⌥` + `C` para copiar la ruta. Si quieres elegir la misma carpeta donde se encuentra `jw-scripts-master`, tan solo escribe `.`
+Obligatorio. Carpeta donde se descargarán las publicaciones. Arrastra la carpeta y suéltala en la ventana de comandos para que aparezca la ruta completa.
 
 
 ## Ejemplos
