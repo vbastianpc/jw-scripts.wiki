@@ -22,7 +22,7 @@ Obligatorio. Ruta de un archivo de video, o la carpeta donde están los videos d
 
 ### Carpeta de destino
 
-Obligatorio. En la carpta de destino se crearán subcarpetas con los nombres de los libros de la Biblia, donde serán cortados los versículos. Arrastra la carpeta de destino y suéltala en la ventana de comandos. Recomendación: usa una carpeta diferente que la usada en `<input>`.
+Obligatorio. Se crearán subcarpetas con los nombres de los libros de la Biblia, donde serán cortados los versículos. Arrastra la carpeta de destino y suéltala en la ventana de comandos. Recomendación: usa una carpeta diferente que la usada en `<input>`.
 
 
 ## Ejemplos
