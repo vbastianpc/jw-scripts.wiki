@@ -57,7 +57,7 @@ You can find more publication codes at [WOL](https://wol.jw.org)
 
 ### `output dir`
 
-Required. Folder where the publications will be downloaded. Drag and drop the folder into the command prompt.
+Required. Directory where the publications will be downloaded. Drag and drop the folder into the command prompt.
 
 
 ## Examples
