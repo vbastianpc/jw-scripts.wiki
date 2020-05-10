@@ -1,8 +1,10 @@
-# Instalación en Windows
+Si no tienes experiencia usando la ventana de comandos, puede que te resulte un poco difícil. Pero no es imposible. Sigue con atención cada uno de los siguientes pasos y lo lograrás.
+
+## Instalación en Windows
 
 1. Descarga e instala [Miniconda3](https://docs.conda.io/en/latest/miniconda.html) para Windows.
 
-2. Copia y pega los siguientes comandos en Anaconda Prompt:
+2. Abre el programa Anaconda Prompt, y pega cada una de las siguientes líneas.
 
     `conda install -y git`
 
@@ -11,21 +13,12 @@
     `conda env update -f jw-scripts/req.yml`
 
 
-## Utilizando el programa
-
-1. Escribe el siguiente comando en Anaconda Prompt.
- 
-    `cd jw-scripts`
-
-2. Ahora puedes utilizar los programas [jw-pub](https://github.com/vbastianpc/jw-scripts/wiki/jw-pub-(S)), [jw-signs](https://github.com/vbastianpc/jw-scripts/wiki/jw-signs-(S)) y [jwb](https://github.com/vbastianpc/jw-scripts/wiki/jwb-(S)). Pincha en los enlaces para encontrar más detalles.
-***
-
-# Instalación en macOS
+## Instalación en macOS
 
 1. Descarga e instala [Miniconda3](https://repo.anaconda.com/miniconda/Miniconda3-latest-MacOSX-x86_64.pkg).
     - Durante la instalación, pulsa el botón _Cambiar la ubicación de la instalación_ y selecciona _Instalar únicamente para mí_.
 
-2. Copia y pega los siguientes comandos en la Terminal de macOS:
+2. Abre la Terminal de macOS y pega cada una de las siguientes líneas.
 
     `source ~/opt/miniconda/bin/activate`
 
@@ -34,27 +27,3 @@
     `git clone https://github.com/vbastianpc/jw-scripts`
 
     `conda env update -f jw-scripts/req.yml`
-
-
-## Utilizando el programa
-
-1. Escribe el siguiente comando en la Terminal.
- 
-    `cd jw-scripts`
-
-2. Ahora puedes utilizar los programas [jw-pub](https://github.com/vbastianpc/jw-scripts/wiki/jw-pub-(S)), [jw-signs](https://github.com/vbastianpc/jw-scripts/wiki/jw-signs-(S)) y [jwb](https://github.com/vbastianpc/jw-scripts/wiki/jwb-(S)). Pincha en los enlaces para encontrar más detalles. Aquí algunos ejemplos:
-
-<br/>
-
-Descargar el libro de Génesis en lenguaje de señas chilena en la carpeta _descargas\_nwt_
-
-`python jw-pub nwt --book 1 --lang SCH ~/Desktop/descargas_nwt`
-
-<br/>
-
-Seleccionar los videos de Génesis que se encuentren en _descargas\_nwt_ y cortarlos en _Biblia_
-
-`python jw-signs nwt ~/Desktop/descargas_nwt --book 1 ~/Desktop/Biblia`
-
-
-
