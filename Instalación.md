@@ -28,3 +28,9 @@ Si no tienes experiencia usando la ventana de comandos, puede que te resulte un 
     `git clone https://github.com/vbastianpc/jw-scripts`
 
     `conda env update -f jw-scripts/req.yml`
+
+***
+
+## Instalación en Linux
+
+Si usas Linux no necesitas ninguna explicación. Ya sabes lo que tienes que hacer.
