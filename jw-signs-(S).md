@@ -4,6 +4,8 @@ Sólo cortará los versículos que te falten. O de los cuales exista una versió
 
 ## Modo de empleo
 
+Esta es la estructura del comando.
+
 `python jw-signs <input> [opciones] <carpeta de destino>`
 
 ### `input`
