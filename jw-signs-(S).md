@@ -8,7 +8,7 @@ Sólo cortará los versículos que te falten. O de los cuales exista una versió
 
 ### `input`
 
-Obligatorio. Ruta de un archivo de video, o el directorio donde están los videos. Arrastra el archivo de video o la carpeta aquí.
+Obligatorio. Ruta de un archivo de video, o la carpeta donde están los videos descargados. Arrastra el archivo de video o la carpeta aquí.
 
 
 ### `opciones`
@@ -20,7 +20,7 @@ Obligatorio. Ruta de un archivo de video, o el directorio donde están los video
 
 ### Carpeta de destino
 
-Obligatorio. Al final de todo debes indicar la carpeta donde se cortarán los videos. Arrastra la carpeta aquí.
+Obligatorio. Carpeta donde se cortaran los videos por versículos. Arrastra la carpeta y suéltala en la ventana de comandos. Recomendación: usa una carpeta diferente que la usada en `input`.
 
 
 ## Ejemplos
