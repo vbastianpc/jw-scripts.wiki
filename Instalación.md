@@ -12,6 +12,7 @@ Si no tienes experiencia usando la ventana de comandos, puede que te resulte un 
 
     `conda env update -f jw-scripts/req.yml`
 
+***
 
 ## Instalación en macOS
 
