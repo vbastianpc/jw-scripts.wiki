@@ -70,17 +70,17 @@ Obligatorio. Carpeta donde se descargarán las publicaciones. Arrastra la carpet
 
 * Descargar todos los videos de la Biblia en lenguaje de señas chilena en calidad 720p.
 
-    `python jw-pub nwt --lang SCH "C:\Mis Descargas\"`
+    `python jw-pub nwt --lang SCH "C:\Mis Descargas"`
 
 * Descargar los videos del libro de _Marcos_ en lenguaje de señas chilena en calidad 720p.
 
-    `python jw-pub nwt --lang SCH --book 41 "C:\Mis Descargas\"`
+    `python jw-pub nwt --lang SCH --book 41 "C:\Mis Descargas"`
 
 * Descargar el folleto _Buenas noticias_ en español en formato pdf.
 
-    `python jw-pub fg --type pdf "C:\Mis Descargas\"`
+    `python jw-pub fg --type pdf "C:\Mis Descargas"`
 
 * Descargar los audios de la Atalaya (ed. estudio) de Octubre de 2019 en inglés.
 
-    `python jw-pub w201910 --lang E --type audio "C:\Mis Descargas\"`
+    `python jw-pub w201910 --lang E --type audio "C:\Mis Descargas"`
 
