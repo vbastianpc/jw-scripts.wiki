@@ -29,3 +29,8 @@ If you have no experience using the command window, it may be a bit difficult fo
 
     `conda env update -f jw-scripts/req.yml`
 
+***
+
+## On Linux
+
+If you use Linux you don't need any explanation. You know what you have to do.
