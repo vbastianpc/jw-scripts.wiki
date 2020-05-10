@@ -8,7 +8,7 @@ Este programa tiene 3 herramientas diferentes:
 <br/>
 
 Para usar cualquiera de ellos, debes abrir tu ventana de comandos (Anaconda Prompt si estás en Windows o Terminal si estás en macOS), y escribir el siguiente comando:
- 
-    `cd jw-scripts`
+
+ `cd jw-scripts`
 
 Ahora está todo listo para usar cualquiera de estas 3 herramientas. Haz click en alguna de ellas para obtener más información. 
