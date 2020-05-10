@@ -1,4 +1,4 @@
-Descarga inteligente de publicaciones en formato pdf, mp3, epub, rtf, zip, m4v o mp4 del sitio [JW.ORG](jw.org).
+Administra descarga inteligente de publicaciones en formato pdf, mp3, epub, rtf, zip, m4v o mp4 del sitio [JW.ORG](jw.org).
 
 ¿Inteligente? Sí. Si tenías una publicación y la intentas descargar nuevamente, simplemente no se descargará. Y si tenías una versión antigua, será reemplazada por la nueva.
 
@@ -29,7 +29,7 @@ Obligatorio. Código de la publicación, por ejemplo:
 Puedes encontrar más códigos de publicaciones en [wol](wol.jw.org), la biblioteca en línea.
 
 
-### Opciones
+### `opciones`
 
 * `--type` Tipo formato. Opciones válidas:
     * `video` mp4, m4v. Valor por defecto.
@@ -39,7 +39,7 @@ Puedes encontrar más códigos de publicaciones en [wol](wol.jw.org), la bibliot
     * `rtf` Archivo de texto enriquecido
     * `zip` Esta opción es una caja de sorpresas. Puedes encontrar archivos de audio, video, epub, en braile, etc
 
-* `--lang` Código del idioma. Si ingresas un código de idioma incorrecto, el programa te mostrará los idiomas válidos. Algunos ejemplos son:
+* `--lang` Código del idioma. Algunos ejemplos son:
     * `S` Español. Valor por defecto.
     * `E` Inglés
     * `F` Francés
@@ -54,7 +54,7 @@ Puedes encontrar más códigos de publicaciones en [wol](wol.jw.org), la bibliot
 * `--no-download` No descarga nada. Sólo analiza las publicaciones elegidas
 
 * `--quality` Tiene sentido si la usas en combinación con `--type video`
-    * `720` Valor por defecto
+    * `720` Valor por defecto.
     * `480` 
     * `360` 
     * `240` 
@@ -62,9 +62,9 @@ Puedes encontrar más códigos de publicaciones en [wol](wol.jw.org), la bibliot
 
 * `--book` Número de libro. Por defecto `0`. Si la usas en combinación con la Biblia (`nwt` o `bi12`), seleccionas un libro específico.
 
-### Carpeta de destino
+### `carpeta de destino`
 
-Obligatorio. Carpeta donde se descargarán las publicaciones. Arrastra la carpeta y suéltala en la ventana de comandos para que aparezca la ruta completa.
+Obligatorio. Carpeta donde se descargarán las publicaciones. Arrastra la carpeta y suéltala en la ventana de comandos.
 
 
 ## Ejemplos
@@ -73,13 +73,21 @@ Obligatorio. Carpeta donde se descargarán las publicaciones. Arrastra la carpet
 
     `python jw-pub nwt --lang SCH "C:\Mis Descargas"`
 
+<br/>
+
 * Descargar los videos del libro de _Marcos_ en lenguaje de señas chilena en calidad 720p.
 
     `python jw-pub nwt --lang SCH --book 41 "C:\Mis Descargas"`
 
+<br/>
+
+
 * Descargar el folleto _Buenas noticias_ en español en formato pdf.
 
     `python jw-pub fg --type pdf "C:\Mis Descargas"`
+
+<br/>
+
 
 * Descargar los audios de la Atalaya (ed. estudio) de Octubre de 2019 en inglés.
 
