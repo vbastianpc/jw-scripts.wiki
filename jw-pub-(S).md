@@ -4,6 +4,7 @@ Descarga inteligente de publicaciones en formato pdf, mp3, epub, rtf, zip, m4v o
 
 
 ## Modo de empleo
+Esta es la estructura del comando.
 
 `python jw-pub <publicación> [opciones] <carpeta de destino>`
 
