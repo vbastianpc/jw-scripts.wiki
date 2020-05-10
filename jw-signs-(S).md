@@ -10,7 +10,7 @@ Esta es la estructura del comando.
 
 ### `input`
 
-Obligatorio. Ruta de un archivo de video, o la carpeta donde están los videos descargados. Arrastra el archivo de video o la carpeta aquí.
+Obligatorio. Ruta de un archivo de video, o la carpeta donde están los videos descargados. Arrastra el archivo de video o la carpeta y suéltala en la ventana de comandos.
 
 
 ### `opciones`
@@ -22,7 +22,7 @@ Obligatorio. Ruta de un archivo de video, o la carpeta donde están los videos d
 
 ### Carpeta de destino
 
-Obligatorio. Carpeta donde se cortaran los videos por versículos. Arrastra la carpeta y suéltala en la ventana de comandos. Recomendación: usa una carpeta diferente que la usada en `input`.
+Obligatorio. En la carpta de destino se crearán subcarpetas con los nombres de los libros de la Biblia, donde serán cortados los versículos. Arrastra la carpeta de destino y suéltala en la ventana de comandos. Recomendación: usa una carpeta diferente que la usada en `<input>`.
 
 
 ## Ejemplos
@@ -31,10 +31,15 @@ Obligatorio. Carpeta donde se cortaran los videos por versículos. Arrastra la c
 
     `python jw-signs "C:\Biblia descargas" "C:\Biblia"`
 
+<br/>
+
 * Buscar los videos de Génesis en la carpeta `Biblia descargas` y cortarlos con aceleración por hardware en la carpeta `Biblia`
 
     `python jw-signs "C:\Biblia descargas" --book 1 --hwaccel "C:\Biblia"`
 
-* Cortar el video `nwt_19_Ps_SCH_10_r720P.mp4` en la carpeta `Salmos`
+<br/>
 
-    `python jw-signs "C:\Biblia descargas\nwt_19_Ps_SCH_10_r720P.mp4" "C:\Salmos"`
+
+* Cortar el video `nwt_19_Ps_SCH_10_r720P.mp4` en la carpeta `Biblia`
+
+    `python jw-signs "C:\Biblia descargas\nwt_19_Ps_SCH_10_r720P.mp4" "C:\Biblia"`
