@@ -1,6 +1,9 @@
 Descarga inteligente de la sección [VIDEOS](https://www.jw.org/es/biblioteca/videos/) del sitio [JW.ORG](jw.org) (Antiguamente esta sección se encontraba en el sitio [tv.jw.org](https://tv.jw.org))
 
 ## Modo de empleo
+
+Esta es la estructura del comando.
+
 `python jwb [opciones] <carpeta de destino>`
 
 
@@ -43,7 +46,7 @@ Descarga inteligente de la sección [VIDEOS](https://www.jw.org/es/biblioteca/vi
 
 * `--latest` Busca el video más reciente de la(s) categoría(s) seleccionada(s).
 
-* `--no-download` No descarga nada. Simplemente muestra en pantalla los videos encontrados. Útil para hacer test de pruebas. 
+* `--no-download` No descarga nada. Simplemente muestra en pantalla los videos encontrados.
 
 * `--limit-rate` Velocidad límite de descarga. Por defecto tiene un valor bajo para no sobrecargar los servidores `1M` (1 megabyte). `0` para no fijar un límite. Escribe un número seguido del sufijo correspondiente.
     * `K` kilobyte
@@ -57,15 +60,15 @@ Obligatorio. Al final de todo debes indicar la ruta de la carpeta donde se desca
 
 * Descargar todos los videos de Programas Mensuales desde Enero de 2019 en español.
 
-    `python jwb --since 2019-01-01 --category StudioMonthlyPrograms "C:\Mis Descargas\"`
+    `python jwb --since 2019-01-01 --category StudioMonthlyPrograms "C:\Mis Descargas"`
 
 * Descargar todos los videos de la categoría Niños excluyendo los de la subcategoría La Pizarra Animada en checo.
 
-    `python jwb  --lang B  --category VODChildren --exclude ChildrenWhiteboard "C:\Mis Descargas\"`
+    `python jwb  --lang B  --category VODChildren --exclude ChildrenWhiteboard "C:\Mis Descargas"`
 
 * Descargar sólo los subtítulos la categoría Discursos
     
-    `python jwb --category StudioTalks --subtitles-only "C:\Mis Descargas\"`
+    `python jwb --category StudioTalks --subtitles-only "C:\Mis Descargas"`
 
 * Mostrar el listado de videos de la Asamblea de 2018
 
