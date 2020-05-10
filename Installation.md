@@ -1,8 +1,10 @@
-# On Windows
+If you have no experience using the command window, it may be a bit difficult for you. But it's not impossible. Follow each step carefully and you will succeed.
+
+## On Windows
 
 1. Download and install [Miniconda3](https://docs.conda.io/en/latest/miniconda.html).
 
-2. Copy and paste the following commands on Anaconda Prompt:
+2. Open Anaconda Prompt and paste the following commands:
 
     `conda install -y git`
 
@@ -10,23 +12,14 @@
 
     `conda env update -f jw-scripts/req.yml`
 
-
-## Using the program
-
-1. Type the following command on Anaconda Prompt.
- 
-    `cd jw-scripts`
-
-2. Now you can call the programs [jw-pub](https://github.com/vbastianpc/jw-scripts/wiki/jw-pub-(E)), [jw-signs](https://github.com/vbastianpc/jw-scripts/wiki/jw-signs-(E)) and [jwb](https://github.com/vbastianpc/jw-scripts/wiki/jwb-(E)). Click on the links to find more details.
-
 ***
 
-# On macOS
+## On macOS
 
 1. Download and install [Miniconda3](https://repo.anaconda.com/miniconda/Miniconda3-latest-MacOSX-x86_64.pkg).
-    - During installation, press the _Change installation location button_ and select _Install only for me_.
+    - During installation, click on _Change installation location_ button and select _Install only for me_.
 
-2. Copy and paste the following commands on Terminal:
+2. Open Terminal and paste the following commands:
 
     `source ~/opt/miniconda/bin/activate`
 
@@ -36,11 +29,3 @@
 
     `conda env update -f jw-scripts/req.yml`
 
-
-## Using the program
-
-1. Type the following command on Anaconda Prompt.
- 
-    `cd jw-scripts`
-
-2. Now you can call the programs [jw-pub](https://github.com/vbastianpc/jw-scripts/wiki/jw-pub-(E)), [jw-signs](https://github.com/vbastianpc/jw-scripts/wiki/jw-signs-(E)) and [jwb](https://github.com/vbastianpc/jw-scripts/wiki/jwb-(E)). Click on the links to find more details.
