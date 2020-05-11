@@ -16,7 +16,9 @@ Required. Directory of a specific video file, or the folder where the videos are
 
 * `--book` Select a booknum of the Bible
 
-* `--hwaccel` Advanced. Split videos with hardware acceleration (NVIDIA cards only). You must install the latest [driver](https://www.nvidia.com/Download/index.aspx?lang=en) and the software [NVIDIA CUDA Toolkit](https://developer.nvidia.com/cuda-toolkit). Look at [this page](https://developer.nvidia.com/video-encode-decode-gpu-support-matrix) to see if your NVIDIA card is compatible. You must verify in both tables (NVENC and NVDEC) that your card is compatible with **H.264**. `--hwaccel` has been successfully verified with the GeForce GTX 1060 card.
+* `--hwaccel` Split videos with hardware acceleration (NVIDIA cards only). Transcoding videos with a graphics card is much faster than using the processor, but the size of the videos will be bigger. You must install the latest [driver](https://www.nvidia.com/Download/index.aspx?lang=en) and the software [NVIDIA CUDA Toolkit](https://developer.nvidia.com/cuda-toolkit). Check [this page](https://developer.nvidia.com/video-encode-decode-gpu-support-matrix) to find out if your NVIDIA card is compatible. You should verify in the NVENC and NVDEC tables that your card is **H.264** compatible.
+
+    We have tested the GeForce GTX 1060 graphics card and the i3-8100 processor. The results indicate that it is 3.16 times faster, but the size of the videos increases 40%.
 
 
 ### `output dir`
