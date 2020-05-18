@@ -10,14 +10,18 @@ Esta es la estructura del comando.
 
 ### `input`
 
-Obligatorio. Ruta de un archivo de video, o la carpeta donde están los videos descargados. Arrastra el archivo de video o la carpeta y suéltala en la ventana de comandos.
+Obligatorio. Ruta donde están los videos que quieres cortar, o la ruta de un archivo de video específico. Arrastra la carpeta o el video y suéltalo en la ventana de comandos.
 
 
 ### `opciones`
 
-* `--book` Selecciona un solo libro de la Biblia
+* `--book` Escribe un número correspondiente al libro de la Biblia. Si quieres elegir varios libros, sepáralos con comas. Por defecto `0`, lo que significa que seleccionará todos.
 
-* `--hwaccel` Cortar videos con aceleración por hardware (sólo tarjetas NVIDIA). Transcodificar videos con una tarjeta gráfica es mucho más rápido que usar el procesador, pero el tamaño de los videos será mayor. Para usar esta opción debes instalar el último [controlador de tu tarjeta](https://www.nvidia.com/Download/index.aspx?lang=es) y el software [NVIDIA CUDA Toolkit](https://developer.nvidia.com/cuda-toolkit). Mira [esta página](https://developer.nvidia.com/video-encode-decode-gpu-support-matrix) para saber si tu tarjeta NVIDIA es compatible. Debes verificar en las tablas NVENC y NVDEC que tu tarjeta sea compatible con **H.264**. 
+* `--chapter` Selecciona uno o varios capítulos, separados por comas. Por defecto `0`, lo que significa que seleccionará todos.
+
+* `--hevc` Elige esta opción si quieres utilizar la codificación **H.265**, llamado también **HEVC** (High Efficiency Video Coding). Este es el último y más avanzado estándard de compresión de video. Disminuye el tamaño de los videos manteniendo la calidad, a costa de tardar más en la transcodificación. Si no eliges esta opción se utilizará la codificación **H.264**.
+
+* `--hwaccel` Cortar videos con aceleración por hardware (sólo tarjetas NVIDIA). Transcodificar videos con una tarjeta gráfica es mucho más rápido que usar el procesador, pero el tamaño de los videos será mayor. Para usar esta opción debes instalar el último [controlador de tu tarjeta](https://www.nvidia.com/Download/index.aspx?lang=es) y el software [NVIDIA CUDA Toolkit](https://developer.nvidia.com/cuda-toolkit). Mira [esta página](https://developer.nvidia.com/video-encode-decode-gpu-support-matrix) para saber si tu tarjeta NVIDIA es compatible. Debes verificar en las tablas NVENC y NVDEC que tu tarjeta sea compatible con **H.264** o **H.265**. 
 
     Hemos comparado la tarjeta gráfica GeForce GTX 1060 con el procesador i3-8100. Los resultados indican que es 3.16 veces más rápido, pero el tamaño de los videos aumenta 40%.
 
@@ -29,18 +33,29 @@ Obligatorio. Se crearán subcarpetas con los nombres de los libros de la Biblia,
 
 ## Ejemplos
 
-* Buscar videos en la carpeta `Biblia descargas` y cortarlos en la carpeta `Biblia`
+* Buscar todos los videos en la carpeta `Biblia descargas` y cortarlos en la carpeta `Biblia`
 
     `python jw-signs "C:\Biblia descargas" "C:\Biblia"`
 
 <br/>
 
-* Buscar los videos de Génesis en la carpeta `Biblia descargas` y cortarlos con aceleración por hardware en la carpeta `Biblia`
+* Buscar los videos de Génesis en la carpeta `Biblia descargas` y cortarlos en la carpeta `Biblia` usando la tarjeta de video.
 
     `python jw-signs "C:\Biblia descargas" --book 1 --hwaccel "C:\Biblia"`
 
 <br/>
 
+* Buscar los videos de Mateo y Marcos en la carpeta `Biblia descargas` y cortarlos en la carpeta `Biblia` usando la codificación HEVC 
+
+    `python jw-signs "C:\Biblia descargas" --book 40,41 --hevc "C:\Biblia"`
+
+<br/>
+
+* Buscar el capítulo 90 del libro de Salmos en la carpeta `Biblia descargas` y cortarlos en la carpeta `Biblia`
+
+    `python jw-signs "C:\Biblia descargas" --book 19 --chapter 90 --hevc "C:\Biblia"`
+
+<br/>
 
 * Cortar el video `nwt_19_Ps_SCH_10_r720P.mp4` en la carpeta `Biblia`
 
