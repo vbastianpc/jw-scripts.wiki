@@ -4,7 +4,7 @@ Si no tienes experiencia usando la ventana de comandos, puede que te resulte un 
 
 1. Descarga e instala [Miniconda3](https://docs.conda.io/en/latest/miniconda.html) para Windows.
 
-2. Abre el programa Anaconda Prompt, y pega cada una de las siguientes líneas.
+2. Abre el programa Anaconda Powershell Prompt, y pega cada una de las siguientes líneas.
 
     `conda install -y git`
 
