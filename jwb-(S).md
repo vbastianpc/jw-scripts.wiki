@@ -52,7 +52,7 @@ Esta es la estructura del comando.
     * `K` kilobyte
     * `M` megabyte
 
-### Carpeta de destino
+### `carpeta de destino`
 Obligatorio. Al final de todo debes indicar la ruta de la carpeta donde se descargarán las publicaciones. Arrastra aquí la carpeta.
 
 
