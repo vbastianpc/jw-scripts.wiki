@@ -23,7 +23,11 @@ Obligatorio. Ruta donde están los videos que quieres cortar, o la ruta de un ar
 
 * `--hwaccel` Cortar videos con aceleración por hardware (sólo tarjetas NVIDIA). Transcodificar videos con una tarjeta gráfica es mucho más rápido que usar el procesador, pero el tamaño de los videos será mayor. Para usar esta opción debes instalar el último [controlador de tu tarjeta](https://www.nvidia.com/Download/index.aspx?lang=es) y el software [NVIDIA CUDA Toolkit](https://developer.nvidia.com/cuda-toolkit). Mira [esta página](https://developer.nvidia.com/video-encode-decode-gpu-support-matrix) para saber si tu tarjeta NVIDIA es compatible. Debes verificar en las tablas NVENC y NVDEC que tu tarjeta sea compatible con **H.264** o **H.265**. 
 
-    Hemos comparado la tarjeta gráfica GeForce GTX 1060 con el procesador i3-8100. Los resultados indican que es 3.16 veces más rápido, pero el tamaño de los videos aumenta 40%.
+    Hemos comparado la tarjeta gráfica GeForce GTX 1060 con el procesador i3-8100. Los resultados indican que es 3.1 veces más rápido, pero el tamaño de los videos aumenta 55%.
+
+| ![i3-8100 vs GTX 1060](https://github.com/vbastianpc/jw-scripts/blob/master/bar.png) | 
+|:--:| 
+| *(a) Velocidad de transcodificación. Más es mejor. <br/>(b) Tamaño de los videos transcodificados. Menos es mejor.* |
 
 
 ### `carpeta de destino`
