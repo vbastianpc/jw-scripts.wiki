@@ -10,7 +10,7 @@ Esta es la estructura del comando.
 
 ### `input`
 
-Obligatorio. Ruta donde están los videos que quieres cortar, o la ruta de un archivo de video específico. Arrastra la carpeta o el video y suéltalo en la ventana de comandos.
+Obligatorio. Ruta donde están los videos que quieres cortar, o la ruta de un archivo de video específico. Arrastra la carpeta o el video y suéltala en la ventana de comandos.
 
 
 ### `opciones`
@@ -19,7 +19,7 @@ Obligatorio. Ruta donde están los videos que quieres cortar, o la ruta de un ar
 
 * `--chapter` Selecciona uno o varios capítulos, separados por comas. Por defecto `0`, lo que significa que seleccionará todos.
 
-* `--hevc` Elige esta opción si quieres utilizar la codificación **H.265**, llamado también **HEVC** (High Efficiency Video Coding). Este es el último y más avanzado estándard de compresión de video. Disminuye el tamaño de los videos manteniendo la calidad, a costa de tardar más en la transcodificación. Si tu equipo está muy limitado de recursos, no uses esta opción, ya que reproducir un video con esta codificación requiere un poco más de capacidad de procesamiento. En ese caso, se utilizará la codificación por defecto: **H.264**.
+* `--hevc` Elige esta opción si quieres utilizar la codificación **H.265**, llamado también **HEVC** (High Efficiency Video Coding). Este es el último y más avanzado estándard de compresión de video. Disminuye el tamaño de los videos manteniendo la calidad, a costa de tardar más en la transcodificación. Si tu equipo está muy limitado de recursos, no uses esta opción, ya que transcodificar y reproducir un video con este códec requiere más capacidad de procesamiento. En ese caso, se utilizará la codificación por defecto: **H.264**.
 
 * `--hwaccel` Cortar videos con aceleración por hardware (sólo tarjetas NVIDIA). Transcodificar videos con una tarjeta gráfica es mucho más rápido que usar el procesador, pero el tamaño de los videos será mayor. Para usar esta opción debes instalar el último [controlador de tu tarjeta](https://www.nvidia.com/Download/index.aspx?lang=es) y el software [NVIDIA CUDA Toolkit](https://developer.nvidia.com/cuda-toolkit). Mira [esta página](https://developer.nvidia.com/video-encode-decode-gpu-support-matrix) para saber si tu tarjeta NVIDIA es compatible. Debes verificar en las tablas NVENC y NVDEC que tu tarjeta sea compatible con **H.264** o **H.265**. 
 
@@ -32,7 +32,7 @@ Obligatorio. Ruta donde están los videos que quieres cortar, o la ruta de un ar
 
 ### `carpeta de destino`
 
-Obligatorio. Se crearán subcarpetas con los nombres de los libros de la Biblia, donde serán cortados los versículos. Arrastra la carpeta de destino y suéltala en la ventana de comandos. Recomendación: usa una carpeta diferente que la usada en `<input>`.
+Obligatorio. Se crearán automáticamente subcarpetas con los nombres de los libros de la Biblia, donde serán cortados los versículos. Arrastra la carpeta de destino y suéltala en la ventana de comandos. Recomendación: usa una carpeta diferente que la usada en `<input>`.
 
 
 ## Ejemplos
