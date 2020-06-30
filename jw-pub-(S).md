@@ -37,7 +37,7 @@ Puedes encontrar más códigos de publicaciones en [wol](wol.jw.org), la bibliot
     * `pdf` pdf
     * `epub+zip` epub
     * `rtf` Archivo de texto enriquecido
-    * `zip` Esta opción es una caja de sorpresas. Puedes encontrar archivos de audio, video, epub, en braile, etc
+    * `zip` Esta opción es una caja de sorpresas. Quizá encuentres archivos de audio, video, epub, en braile, etc
 
 * `--lang` Código del idioma. Algunos ejemplos son:
     * `S` Español. Valor por defecto.
@@ -51,7 +51,7 @@ Puedes encontrar más códigos de publicaciones en [wol](wol.jw.org), la bibliot
     * `LSB` Lenguaje de señas brasileña
     * `ISL` Lenguaje de señas italiana
 
-* `--no-download` No descarga nada. Sólo analiza las publicaciones elegidas
+* `--no-download` No descarga nada. Mostrará en pantalla las publicaciones encontradas.
 
 * `--quality` Tiene sentido si la usas en combinación con `--type video`
     * `720` Valor por defecto.
