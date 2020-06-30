@@ -1,4 +1,4 @@
-Administra descarga inteligente de publicaciones en formato pdf, mp3, epub, rtf, zip, m4v o mp4 del sitio [JW.ORG](jw.org).
+Descarga inteligente de publicaciones del sitio [JW.ORG](jw.org) en formato pdf, mp3, epub, rtf, zip, m4v o mp4.
 
 ¿Inteligente? Sí. Si tenías una publicación y la intentas descargar nuevamente, simplemente no se descargará. Y si tenías una versión antigua, será reemplazada por la nueva.
 
